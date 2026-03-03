@@ -113,3 +113,4 @@ This is an example of code coverage report.
 ![istanbul report](https://files.gitter.im/rinoma/trGG/Screen-Shot-2017-07-10-at-16.20.05.png)
 # Github-api
 # Github-api
+# github-api-ws
